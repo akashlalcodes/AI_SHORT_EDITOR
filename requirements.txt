@@ -1,0 +1,7 @@
+faster-whisper==1.2.1
+mediapipe==1.0.1
+opencv-python==5.0.0.93
+numpy==2.5.3
+pillow==12.3.0
+google-genai==2.22.0
+python-dotenv==1.2.3

@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python & virtual environment
+video_env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Media inputs, outputs, and temp debug files
+input/*
+output/*
+temp/*
+!input/.gitkeep
+!output/.gitkeep
+!temp/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
